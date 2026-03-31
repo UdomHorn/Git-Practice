@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodePath Learning Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <nav class="topbar">
+        <div class="brand">
+          <span class="brand-mark">C</span>
+          <div>
+            <p class="brand-title">CodePath</p>
+            <p class="brand-subtitle">Simple coding platform</p>
+          </div>
+        </div>
+        <a class="top-link" href="#languages">Explore Languages</a>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="eyebrow">Learn better, faster</p>
+          <h1>Understand coding languages with one simple platform.</h1>
+          <p class="hero-text">
+            Compare popular programming languages, see where each one is used, and
+            pick the best option for web, mobile, data, systems, and beginner learning.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button primary" href="#languages">Start Learning</a>
+            <a class="button secondary" href="#guide">View Guide</a>
+          </div>
+
+          <div class="hero-stats">
+            <article>
+              <strong>12+</strong>
+              <span>Popular languages</span>
+            </article>
+            <article>
+              <strong>5</strong>
+              <span>Main categories</span>
+            </article>
+            <article>
+              <strong>Easy</strong>
+              <span>Simple navigation</span>
+            </article>
+          </div>
+        </section>
+
+        <aside class="hero-panel">
+          <p class="panel-title">Quick path</p>
+          <ul class="path-list">
+            <li>Choose a learning goal</li>
+            <li>Filter languages by category</li>
+            <li>Read key facts and examples</li>
+            <li>Pick the best language to start</li>
+          </ul>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="guide" id="guide">
+        <div class="section-heading">
+          <p class="eyebrow">Learning guide</p>
+          <h2>How to use this platform efficiently</h2>
+        </div>
+
+        <div class="guide-grid">
+          <article class="guide-card">
+            <h3>1. Search quickly</h3>
+            <p>Use the search box to find any language by name or by purpose like web, app, data, or systems.</p>
+          </article>
+          <article class="guide-card">
+            <h3>2. Filter smartly</h3>
+            <p>Select a category to narrow the list and compare similar languages without confusion.</p>
+          </article>
+          <article class="guide-card">
+            <h3>3. Read the details</h3>
+            <p>Each language includes difficulty, best use cases, benefits, and a short sample idea for beginners.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="languages-section" id="languages">
+        <div class="section-heading">
+          <p class="eyebrow">Language explorer</p>
+          <h2>Find the right coding language</h2>
+        </div>
+
+        <div class="toolbar">
+          <label class="searchbox" for="searchInput">
+            <span>Search</span>
+            <input id="searchInput" type="text" placeholder="Search language or use case">
+          </label>
+
+          <label class="filterbox" for="categoryFilter">
+            <span>Category</span>
+            <select id="categoryFilter">
+              <option value="all">All categories</option>
+              <option value="Web">Web</option>
+              <option value="Mobile">Mobile</option>
+              <option value="Data">Data</option>
+              <option value="Systems">Systems</option>
+              <option value="General">General</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="content-grid">
+          <section>
+            <div class="results-bar">
+              <p id="resultsCount">Showing all languages</p>
+            </div>
+            <div class="language-grid" id="languageGrid"></div>
+          </section>
+
+          <aside class="details-panel" id="detailsPanel">
+            <p class="details-kicker">Selected language</p>
+            <h3 id="detailName">JavaScript</h3>
+            <p id="detailSummary">A flexible language used to create interactive websites and many modern applications.</p>
+
+            <div class="detail-meta">
+              <span id="detailCategory">Web</span>
+              <span id="detailDifficulty">Beginner friendly</span>
+            </div>
+
+            <div class="detail-block">
+              <h4>Best for</h4>
+              <p id="detailBestFor"></p>
+            </div>
+
+            <div class="detail-block">
+              <h4>Main strengths</h4>
+              <ul id="detailStrengths"></ul>
+            </div>
+
+            <div class="detail-block">
+              <h4>Popular tools</h4>
+              <p id="detailTools"></p>
+            </div>
+
+            <div class="detail-block">
+              <h4>Starter project idea</h4>
+              <p id="detailProject"></p>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
